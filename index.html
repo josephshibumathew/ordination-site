@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dn. Mathew Ordination</title>
+<meta name="description" content="You are cordially invited to the priestly ordination of Dn. Mathew (Ajo) Moolamkunnam, Saturday, Dec 26, 2026, 2:15 pm, Fathima Matha Syro Malabar Church, Pallikkuttumma.">
+<meta name="theme-color" content="#3d0a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: reverent and joyful; deep colour, fine gold, generous air, quiet motion
+   IDEA a sanctuary at evening: wine-dark nave, candle glow drifting behind the poster, gilt arch and gilt-edged cards
+   PICTURE the uploaded poster, whole, in a gilded arch with a soft halo of light behind it
+   COLOUR wine #3d0a14 to #5a1220 ground, ivory ink, burnished gold gradient accent, glassy wine panels
+   TYPE Cormorant Garamond 600 for the name and headings + Manrope for text and controls
+   LAYOUT laptop: poster arch left (sticky), invitation, facts, countdown and actions right; phone: name, poster, facts, actions */
+:root{color-scheme:dark;--bg:#3d0a14;--bg2:#2c0610;--wine:#5a1220;--ink:#fbf4e8;--soft:#e8d6c2;--mute:#c9b2a0;--gold:#e2bf6e;--gold-d:#b48a3a;--gold-l:#f6e2a8;--line:rgba(226,191,110,.32);--glass:rgba(255,236,210,.055);--gg:linear-gradient(135deg,#f6e2a8 0%,#e2bf6e 35%,#b48a3a 65%,#efd28c 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% -10%,#6b1828 0%,#47101b 45%,#2a0610 100%)}
+.sky::before{content:"";position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpath d='M32 26v12M26 32h12' stroke='%23e2bf6e' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.glow{position:absolute;border-radius:50%;filter:none;pointer-events:none}
+.glow.a{width:70vmax;height:70vmax;left:-20vmax;top:-25vmax;background:radial-gradient(closest-side,rgba(240,190,110,.20),transparent 70%);animation:drift 26s ease-in-out infinite alternate}
+.glow.b{width:60vmax;height:60vmax;right:-22vmax;bottom:-28vmax;background:radial-gradient(closest-side,rgba(150,30,55,.45),transparent 70%);animation:drift 32s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate3d(6vmax,5vmax,0) scale(1.08)}}
+.band{padding-block:clamp(32px,6vw,88px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.first{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:"poster head" "poster info";column-gap:clamp(32px,6vw,96px);align-items:start}
+.head{grid-area:head;padding-top:clamp(8px,4vw,56px)}
+.info{grid-area:info}
+.posterBox{grid-area:poster;position:sticky;top:28px}
+.invite{font-size:clamp(17px,1.5vw,20px);font-weight:500;color:var(--soft);margin:0 0 14px;max-width:30em;letter-spacing:.01em}
+h1{font:600 clamp(46px,6.6vw,88px)/1.02 "Cormorant Garamond",Georgia,serif;letter-spacing:-.015em;margin:0;text-wrap:balance;color:var(--ink)}
+.orn{display:flex;align-items:center;gap:14px;margin:28px 0 26px;color:var(--gold)}
+.orn::before,.orn::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold) 40%,var(--gold) 60%,transparent)}
+.orn::before{flex:0 0 0}
+.orn svg{width:22px;height:22px;flex:none}
+.orn.c::before{flex:1}
+.arch{position:relative;margin:0 auto;max-width:440px;padding:2px;border-radius:999px 999px 18px 18px/250px 250px 18px 18px;background:var(--gg);box-shadow:0 30px 60px -20px rgba(10,0,3,.7),0 0 0 1px rgba(0,0,0,.2)}
+.arch::after{content:"";position:absolute;inset:-40px -30px;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(246,214,140,.28),transparent 75%);animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55;transform:scale(.96)}}
+.archIn{position:relative;border-radius:inherit;padding:58px 16px 16px;background:linear-gradient(180deg,#651726 0%,#3f0c17 100%);overflow:hidden}
+.archIn::before{content:"";position:absolute;inset:8px;border:1px solid rgba(226,191,110,.45);border-radius:999px 999px 12px 12px/240px 240px 12px 12px;pointer-events:none}
+.archIn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,240,200,.10),transparent);transform:skewX(-12deg);animation:sheen 1.8s .6s ease-out 1 both}
+@keyframes sheen{from{left:-60%}to{left:130%}}
+.arch .cross{position:absolute;top:16px;left:50%;width:28px;height:32px;transform:translateX(-50%);filter:drop-shadow(0 0 8px rgba(246,214,140,.45))}
+.posterBtn{display:block;padding:0;border:0;background:none;width:100%;border-radius:8px;cursor:zoom-in;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.posterBtn:hover{transform:translateY(-3px)}
+.posterBtn:focus-visible{outline:3px solid var(--gold-l);outline-offset:4px}
+.poster{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 14px 30px rgba(0,0,0,.4);background:#ddd}
+.hint{text-align:center;font-size:13px;color:var(--mute);margin:14px 0 0}
+.facts{display:grid;gap:12px;margin:0}
+.fact{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px;border-radius:16px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .3s,background .3s}
+.fact:hover{border-color:rgba(226,191,110,.6);background:rgba(255,236,210,.08)}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(246,226,168,.18),rgba(180,138,58,.08));border:1px solid var(--line);color:var(--gold)}
+.ico svg{width:22px;height:22px}
+.fact .dt{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.04em;margin:0 0 2px}
+.fact .dd{margin:0;font-size:clamp(16px,1.4vw,18px);color:var(--soft)}
+.dd .big{font:600 clamp(23px,2.3vw,30px)/1.18 "Cormorant Garamond",Georgia,serif;display:block;color:var(--ink)}
+.nowrap{white-space:nowrap}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 10px}
+.cell{position:relative;text-align:center;padding:16px 6px 12px;border-radius:16px;background:linear-gradient(180deg,rgba(255,236,210,.08),rgba(255,236,210,.02));border:1px solid var(--line);overflow:hidden}
+.cell::before{content:"";position:absolute;left:18%;right:18%;top:0;height:2px;background:var(--gg);border-radius:0 0 2px 2px}
+.cell b{display:block;font:600 clamp(32px,4vw,52px)/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums lining-nums;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cell b.tick{animation:tick .45s ease-out}
+@keyframes tick{from{opacity:.35;transform:translateY(-4px)}}
+.cell span{display:block;margin-top:6px;font-size:13px;color:var(--mute);letter-spacing:.03em}
+.countNote{font-size:14px;color:var(--mute);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:11px 20px;border-radius:999px;border:1px solid rgba(226,191,110,.7);background:rgba(255,236,210,.04);color:var(--ink);font:600 15px/1.2 "Manrope",system-ui,sans-serif;text-decoration:none;cursor:pointer;overflow:hidden;transition:transform .25s ease,background .25s,box-shadow .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);background:rgba(226,191,110,.14);box-shadow:0 10px 22px -10px rgba(0,0,0,.6)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:3px solid var(--gold-l);outline-offset:3px}
+.btn.solid{background:var(--gg);color:#2a0710;border-color:transparent;box-shadow:0 8px 22px -10px rgba(226,191,110,.6)}
+.btn.solid::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);transition:left .6s ease}
+.btn.solid:hover::after{left:130%}
+.btn svg{width:18px;height:18px;flex:none}
+.grp{margin-top:22px}
+.grp h2{font:700 13px/1.3 "Manrope",sans-serif;letter-spacing:.04em;color:var(--gold);margin:0 0 10px}
+.status{min-height:22px;font-size:14px;color:var(--gold-l);margin:10px 0 0}
+.contact{position:relative;background:linear-gradient(180deg,rgba(20,2,6,.35),rgba(20,2,6,.15));border-block:1px solid var(--line)}
+.secHead{display:flex;align-items:center;gap:18px;margin:0 0 28px}
+.secHead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--gold),transparent)}
+.contact h2{font:600 clamp(34px,4vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{position:relative;padding:1px;border-radius:22px;background:linear-gradient(160deg,rgba(246,226,168,.65),rgba(180,138,58,.15) 45%,rgba(226,191,110,.45));transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -22px rgba(0,0,0,.75)}
+.cardIn{height:100%;display:flex;flex-direction:column;gap:14px;padding:26px 24px 24px;border-radius:21px;background:linear-gradient(170deg,#5d1422 0%,#3c0b15 100%)}
+.cardIn .mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);color:var(--gold);background:rgba(226,191,110,.08)}
+.cardIn .mark svg{width:20px;height:20px}
+.card .names{font:600 clamp(23px,2.2vw,28px)/1.3 "Cormorant Garamond",Georgia,serif;margin:0}
+.card .num{font-size:19px;font-weight:700;letter-spacing:.03em;margin:0;font-variant-numeric:tabular-nums;color:var(--gold-l)}
+.card .btns{margin-top:auto;padding-top:4px}
+.close{text-align:center;padding-block:clamp(48px,8vw,110px)}
+.close p{margin:0}
+.close .cross{width:34px;height:38px;margin:0 auto 18px;display:block;filter:drop-shadow(0 0 10px rgba(246,214,140,.5))}
+.close .love{font:500 clamp(20px,2vw,24px)/1.3 "Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--soft);margin-bottom:10px}
+.close .fam{font:600 clamp(34px,5.2vw,64px)/1.08 "Cormorant Garamond",Georgia,serif;text-wrap:balance;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.close .orn{max-width:360px;margin:26px auto 0}
+.lb{position:fixed;inset:0;z-index:9;background:rgba(18,2,6,.94);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:100%;max-height:calc(100% - 72px);width:auto;height:auto;border-radius:8px;transform:scale(.96);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.lb.on img{transform:none}
+.lb .x{position:absolute;top:14px;right:14px}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@media (max-width:900px){
+.first{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "poster" "info"}
+.posterBox{position:static;margin:30px 0 8px}
+.head{padding-top:0;text-align:center}
+.invite{margin-inline:auto}
+.info .orn::before{flex:1}
+}
+@media (max-width:600px){
+.cards{grid-template-columns:minmax(0,1fr)}
+.count{gap:7px}
+.cell{padding:12px 2px 10px;border-radius:13px}
+.btn{flex:1 1 auto;justify-content:center}
+.fact{grid-template-columns:42px minmax(0,1fr);gap:13px;padding:14px}
+.ico{width:42px;height:42px;border-radius:12px}
+.archIn{padding:50px 11px 11px}
+.arch .cross{top:12px}
+.cardIn{padding:22px 18px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="glow a"></div><div class="glow b"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2a8"/><stop offset=".5" stop-color="#e2bf6e"/><stop offset="1" stop-color="#b48a3a"/></linearGradient>
+    <symbol id="cross" viewBox="0 0 26 30">
+      <g fill="url(#gold)">
+        <rect x="11.2" y="4" width="3.6" height="24" rx="1"/>
+        <rect x="3" y="10.2" width="20" height="3.6" rx="1"/>
+        <circle cx="13" cy="3.2" r="2.6"/><circle cx="2.6" cy="12" r="2.6"/><circle cx="23.4" cy="12" r="2.6"/>
+      </g>
+    </symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l1.8 7.2L21 12l-7.2 1.8L12 22l-1.8-8.2L3 12l7.2-2.8z"/></symbol>
+  </defs>
+</svg>
+
+<main>
+<section class="band">
+  <div class="wrap first">
+    <header class="head">
+      <p class="invite rise">You are cordially invited to the priestly ordination of</p>
+      <h1 class="rise d1">Dn. Mathew (Ajo) Moolamkunnam</h1>
+    </header>
+
+    <div class="posterBox rise d2">
+      <div class="arch">
+        <div class="archIn">
+          <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+          <button class="posterBtn" id="openPoster" type="button" aria-label="View the invitation poster full size">
+            <img class="poster" src="poster.jpg" width="720" height="1280" alt="Invitation poster for the priestly ordination of Dn. Mathew (Ajo) Moolamkunnam">
+          </button>
+        </div>
+      </div>
+      <p class="hint">Tap the poster to view it full size</p>
+    </div>
+
+    <div class="info rise d3">
+      <div class="orn" aria-hidden="true"><svg><use href="#star"/></svg></div>
+      <div class="facts">
+        <div class="fact">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <div><p class="dt">Date</p>
+          <p class="dd"><span class="big"><span class="nowrap">Dec 26, 2026</span>, Saturday</span></p></div>
+        </div>
+        <div class="fact">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span>
+          <div><p class="dt">Time</p>
+          <p class="dd"><span class="big nowrap">2:15 pm</span></p></div>
+        </div>
+        <div class="fact">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v5M10 4h4M5 21V12l7-5 7 5v9M3 21h18"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></svg></span>
+          <div><p class="dt">Church</p>
+          <p class="dd"><span class="big">Fathima Matha Syro Malabar Church</span>Pallikkuttumma, Kerala, India</p></div>
+        </div>
+      </div>
+
+      <div class="count" id="count" aria-live="off">
+        <div class="cell"><b id="cd">--</b><span>Days</span></div>
+        <div class="cell"><b id="ch">--</b><span>Hours</span></div>
+        <div class="cell"><b id="cm">--</b><span>Minutes</span></div>
+        <div class="cell"><b id="cs">--</b><span>Seconds</span></div>
+      </div>
+      <p class="countNote">Until Dec 26, 2026, 2:15 pm (India time)</p>
+
+      <div class="btns">
+        <a class="btn solid" href="https://maps.app.goo.gl/hQhQL2tZTW4UkQqH6" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          Open in Google Maps</a>
+      </div>
+
+      <div class="grp">
+        <h2>Add to calendar</h2>
+        <div class="btns">
+          <a class="btn" id="gcal" target="_blank" rel="noopener" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            Google Calendar</a>
+        </div>
+      </div>
+
+      <div class="grp" id="shareGrp">
+        <h2>Share this invitation</h2>
+        <div class="btns">
+          <a class="btn" id="waShare" target="_blank" rel="noopener" href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5 0a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+            Share on WhatsApp</a>
+          <button class="btn" id="copy" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            Copy link</button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" aria-labelledby="ct">
+  <div class="wrap">
+    <div class="secHead"><h2 id="ct">Contact</h2></div>
+    <div class="cards">
+      <article class="card"><div class="cardIn">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <p class="names">Dn. Mathew (Ajo) Moolamkunnam</p>
+        <p class="num">+91 8330035348</p>
+        <div class="btns">
+          <a class="btn solid" href="tel:+918330035348">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call</a>
+          <a class="btn" href="https://wa.me/918330035348" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            WhatsApp</a>
+        </div>
+      </div></article>
+      <article class="card"><div class="cardIn">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <p class="names">Sibi Joseph<br>Ansamma Sibi<br>Sanjo, Jijo</p>
+        <p class="num">+91 9447597021</p>
+        <div class="btns">
+          <a class="btn solid" href="tel:+919447597021">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call</a>
+          <a class="btn" href="https://wa.me/919447597021" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            WhatsApp</a>
+        </div>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band close">
+  <div class="wrap">
+    <svg class="cross" aria-hidden="true"><use href="#cross"/></svg>
+    <p class="love">With Love and Prayers</p>
+    <p class="fam">Moolamkunnam &amp; Vallithanam Family</p>
+    <div class="orn c" aria-hidden="true"><svg><use href="#star"/></svg></div>
+  </div>
+</section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Invitation poster">
+  <button class="btn x" id="closeLb" type="button">Close</button>
+  <img src="poster.jpg" alt="Invitation poster for the priestly ordination of Dn. Mathew (Ajo) Moolamkunnam">
+</div>
+
+<script>
+{
+  const ARTIFACT_URL = "https://claude.ai/artifact/CjMn3h1ooAbuHb3PPzEjDt";
+  const host = location.hostname || "";
+  const SHARE_URL = /claude/.test(host) || !/^https?:$/.test(location.protocol) ? ARTIFACT_URL : location.origin + location.pathname;
+  const EVENT = Date.parse("2026-12-26T14:15:00+05:30");
+  const NAME = "Dn. Mathew (Ajo) Moolamkunnam";
+  const PLACE = "Fathima Matha Syro Malabar Church, Pallikkuttumma, Kerala, India";
+  const MAP = "https://maps.app.goo.gl/hQhQL2tZTW4UkQqH6";
+  const CAL_TITLE = "Priestly Ordination of " + NAME;
+  const $ = id => document.getElementById(id);
+  const status = $("status");
+
+  // Countdown
+  const pad = n => String(n).padStart(2, "0");
+  const set = (id, v) => { const el = $(id); if (el.textContent !== v) { el.textContent = v; el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); } };
+  const tick = () => {
+    let s = Math.max(0, Math.floor((EVENT - Date.now()) / 1000));
+    const d = Math.floor(s / 86400); s -= d * 86400;
+    const h = Math.floor(s / 3600); s -= h * 3600;
+    const m = Math.floor(s / 60); s -= m * 60;
+    set("cd", String(d)); set("ch", pad(h)); set("cm", pad(m)); set("cs", pad(s));
+  };
+  tick();
+  const timer = setInterval(tick, 1000);
+
+  // Google Calendar (2:15 pm IST = 08:45 UTC)
+  const g = new URLSearchParams({action: "TEMPLATE", text: CAL_TITLE, dates: "20261226T084500Z/20261226T084500Z", location: PLACE, details: "Map: " + MAP});
+  $("gcal").href = "https://calendar.google.com/calendar/render?" + g.toString();
+
+  // Share
+  const url = SHARE_URL;
+  const msg = "You are cordially invited to the priestly ordination of " + NAME + ". Dec 26, 2026, Saturday, 2:15 pm. " + PLACE + ". " + url;
+  $("waShare").href = "https://wa.me/?text=" + encodeURIComponent(msg);
+  $("copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(url); status.textContent = "Link copied."; }
+    catch (e) { status.textContent = "Copy this link: " + url; }
+  });
+
+  // Poster lightbox
+  const lb = $("lb");
+  const open = () => { lb.classList.add("on"); $("closeLb").focus(); };
+  const close = () => { lb.classList.remove("on"); $("openPoster").focus(); };
+  $("openPoster").addEventListener("click", open);
+  $("closeLb").addEventListener("click", close);
+  lb.addEventListener("click", e => { if (e.target === lb) close(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && lb.classList.contains("on")) close(); });
+}
+</script>
+</body>
+</html>
